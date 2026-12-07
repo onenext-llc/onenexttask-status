@@ -16,7 +16,7 @@ assignees:
   - onenext-llc
 
 status-website:
-  cname: status.onenexttask.com
+  baseUrl: /onenexttask-status
   name: OneNextTask Status
   introTitle: "OneNextTask status"
   introMessage: "Checked every 5 minutes. Brain dumps are sorted by Anthropic's AI, which has its own status page, linked above."
