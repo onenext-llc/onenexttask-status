@@ -29,7 +29,7 @@ status-website:
   introMessage: "Checked every 5 minutes. Brain dumps are sorted by Anthropic's AI, which has its own status page, linked above."
   navbar:
     - title: Status
-      href: /
+      href: /onenexttask-status/
     - title: AI sorting (Anthropic)
       href: https://status.anthropic.com
     - title: OneNextTask
