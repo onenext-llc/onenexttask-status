@@ -4,12 +4,20 @@ repo: onenexttask-status
 sites:
   - name: Website
     url: https://onenexttask.com
+    type: globalping
+    location: US
   - name: Sign-in
     url: https://onenexttask.com/api/status?check=login
+    type: globalping
+    location: US
   - name: Database
     url: https://onenexttask.com/api/status?check=database
+    type: globalping
+    location: US
   - name: Voice capture
     url: https://onenexttask.com/api/status?check=voice
+    type: globalping
+    location: US
 
 assignees:
   - onenext-llc
